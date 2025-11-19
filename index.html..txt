@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Vibe Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>New Vibe Store</h1>
+    </header>
+
+    <div class="container">
+        <h2 class="title">Loja Oficial da Cidade</h2>
+
+        <div class="products">
+
+            <!-- Produto 1 -->
+            <div class="card">
+                <img src="img/produto1.jpg" alt="VIP Bronze">
+                <h3>VIP Bronze</h3>
+                <p class="price">R$ 15,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="card">
+                <img src="img/produto2.jpg" alt="Carro Esportivo">
+                <h3>Carro Esportivo</h3>
+                <p class="price">R$ 35,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="card">
+                <img src="img/produto3.jpg" alt="Casa Média">
+                <h3>Casa Média</h3>
+                <p class="price">R$ 60,00</p>
+                <button class="buy-btn">Comprar</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        New Vibe © 2025 — Loja Oficial da Cidade
+    </footer>
+
+</body>
+</html>
